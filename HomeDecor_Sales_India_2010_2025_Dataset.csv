@@ -1,0 +1,501 @@
+Brand,Product_Type,Material,Year,Price_INR,Units Sold,City,Total Revenue
+Godrej Interio,Storage Units,Metal,2010,32996,1183,Delhi,39034268
+Pepperfry,Decor Items,Glass,2023,6426,4967,Hyderabad,31917942
+Nilkamal,Lighting,Wood,2020,8224,287,Bangalore,2360288
+Godrej Interio,Curtains,Plastic,2022,13657,2996,Pune,40916372
+Urban Ladder,Carpets,Plastic,2020,20782,2580,Pune,53617560
+Nilkamal,Furniture,Fabric,2011,2780,2010,Pune,5587800
+Nilkamal,Carpets,Metal,2018,49090,1098,Pune,53900820
+Godrej Interio,Curtains,Wood,2019,27231,2579,Delhi,70228749
+Home Centre,Curtains,Metal,2011,27185,3014,Chennai,81935590
+Urban Ladder,Curtains,Wood,2014,38958,1013,Bangalore,39464454
+Godrej Interio,Carpets,Fabric,2018,23819,586,Delhi,13957934
+Urban Ladder,Storage Units,Fabric,2018,19439,4273,Pune,83062847
+Urban Ladder,Curtains,Plastic,2017,22363,3729,Kolkata,83391627
+Nilkamal,Decor Items,Metal,2010,40141,4237,Chennai,170077417
+Pepperfry,Carpets,Plastic,2010,6576,3774,Kolkata,24817824
+Urban Ladder,Curtains,Metal,2018,37244,592,Hyderabad,22048448
+Durian,Decor Items,Plastic,2022,69716,895,Kolkata,62395820
+Nilkamal,Storage Units,Glass,2020,9511,3653,Hyderabad,34743683
+Home Centre,Lighting,Glass,2017,31507,3086,Hyderabad,97230602
+Pepperfry,Storage Units,Glass,2019,39910,2544,Pune,101531040
+Durian,Curtains,Glass,2018,62588,4535,Hyderabad,283836580
+Durian,Carpets,Wood,2016,39627,2769,Mumbai,109727163
+Home Centre,Wall Art,Glass,2012,6455,1934,Bangalore,12483970
+Pepperfry,Curtains,Fabric,2012,45659,4188,Bangalore,191219892
+Nilkamal,Wall Art,Fabric,2011,54425,4399,Pune,239415575
+IKEA,Decor Items,Wood,2014,52898,3251,Mumbai,171971398
+Pepperfry,Lighting,Glass,2021,16051,2760,Kolkata,44300760
+Home Centre,Furniture,Glass,2021,1326,2003,Delhi,2655978
+Durian,Storage Units,Glass,2012,69560,4787,Kolkata,332983720
+Nilkamal,Lighting,Plastic,2023,48637,3900,Delhi,189684300
+Pepperfry,Curtains,Metal,2015,12336,739,Hyderabad,9116304
+IKEA,Wall Art,Plastic,2011,29341,2000,Chennai,58682000
+IKEA,Storage Units,Metal,2021,51827,506,Delhi,26224462
+Urban Ladder,Wall Art,Glass,2012,35331,2180,Chennai,77021580
+Urban Ladder,Carpets,Glass,2014,9512,4026,Bangalore,38295312
+Godrej Interio,Wall Art,Plastic,2021,66255,4294,Chennai,284498970
+Home Centre,Carpets,Plastic,2020,5909,1229,Bangalore,7262161
+Pepperfry,Decor Items,Metal,2020,50068,4335,Mumbai,217044780
+Pepperfry,Storage Units,Fabric,2010,55415,3615,Mumbai,200325225
+Godrej Interio,Storage Units,Metal,2022,30559,932,Pune,28480988
+Durian,Furniture,Plastic,2010,60912,449,Pune,27349488
+Durian,Curtains,Plastic,2019,27389,658,Hyderabad,18021962
+Godrej Interio,Carpets,Wood,2018,30815,1688,Delhi,52015720
+Durian,Furniture,Plastic,2016,29809,2198,Hyderabad,65520182
+Urban Ladder,Wall Art,Wood,2010,62846,1432,Bangalore,89995472
+Pepperfry,Wall Art,Fabric,2024,26943,1453,Hyderabad,39148179
+Godrej Interio,Furniture,Metal,2021,6954,869,Chennai,6043026
+Pepperfry,Storage Units,Metal,2023,22604,3342,Bangalore,75542568
+IKEA,Wall Art,Wood,2025,42488,869,Pune,36922072
+Urban Ladder,Decor Items,Metal,2017,65088,469,Mumbai,30526272
+Nilkamal,Decor Items,Plastic,2012,51995,4269,Pune,221966655
+Urban Ladder,Furniture,Glass,2017,21381,4567,Delhi,97647027
+Godrej Interio,Carpets,Wood,2024,53448,3352,Bangalore,179157696
+Nilkamal,Carpets,Metal,2014,30887,1558,Bangalore,48121946
+IKEA,Furniture,Wood,2010,50730,817,Chennai,41446410
+Godrej Interio,Carpets,Wood,2016,33781,2094,Delhi,70737414
+Home Centre,Storage Units,Glass,2014,70098,2189,Mumbai,153444522
+Pepperfry,Storage Units,Plastic,2015,46967,3079,Kolkata,144611393
+IKEA,Carpets,Wood,2025,44208,1599,Bangalore,70688592
+Pepperfry,Decor Items,Metal,2015,40299,1814,Bangalore,73102386
+Durian,Carpets,Fabric,2017,53069,2695,Chennai,143020955
+Home Centre,Storage Units,Wood,2018,39359,3766,Hyderabad,148225994
+Home Centre,Lighting,Wood,2011,49587,4655,Mumbai,230827485
+IKEA,Curtains,Glass,2018,36288,4531,Pune,164420928
+Home Centre,Wall Art,Plastic,2021,23231,2343,Delhi,54430233
+Nilkamal,Lighting,Fabric,2024,62481,4887,Bangalore,305344647
+Home Centre,Carpets,Metal,2020,64283,2758,Bangalore,177292514
+Pepperfry,Decor Items,Fabric,2019,49953,950,Pune,47455350
+Pepperfry,Furniture,Metal,2018,7168,3134,Mumbai,22464512
+Godrej Interio,Carpets,Plastic,2022,28224,2059,Hyderabad,58113216
+Pepperfry,Decor Items,Metal,2019,45804,291,Bangalore,13328964
+Godrej Interio,Curtains,Glass,2024,57785,2435,Mumbai,140706475
+Pepperfry,Carpets,Glass,2025,50869,4318,Pune,219652342
+Nilkamal,Storage Units,Glass,2019,53126,721,Chennai,38303846
+Godrej Interio,Furniture,Glass,2025,24198,213,Hyderabad,5154174
+Urban Ladder,Decor Items,Fabric,2016,51661,514,Delhi,26553754
+Durian,Decor Items,Plastic,2010,69377,3092,Bangalore,214513684
+IKEA,Decor Items,Metal,2016,66441,4642,Mumbai,308419122
+Pepperfry,Curtains,Metal,2019,9878,4845,Chennai,47858910
+Home Centre,Carpets,Glass,2014,25803,2492,Delhi,64301076
+Pepperfry,Curtains,Glass,2015,63568,4848,Kolkata,308177664
+Home Centre,Wall Art,Wood,2019,51847,2405,Mumbai,124692035
+Durian,Wall Art,Plastic,2016,72426,4328,Mumbai,313459728
+Durian,Carpets,Fabric,2023,58460,4774,Delhi,279088040
+Durian,Storage Units,Metal,2024,50586,2607,Chennai,131877702
+Home Centre,Curtains,Wood,2014,2725,595,Kolkata,1621375
+Pepperfry,Furniture,Wood,2016,26815,4769,Pune,127880735
+Durian,Decor Items,Metal,2018,34120,3885,Chennai,132556200
+Nilkamal,Decor Items,Fabric,2012,65681,643,Hyderabad,42232883
+Godrej Interio,Carpets,Wood,2025,27089,4889,Bangalore,132438121
+Home Centre,Storage Units,Wood,2017,4189,3854,Delhi,16144406
+Home Centre,Wall Art,Plastic,2011,26483,1509,Pune,39962847
+Pepperfry,Wall Art,Fabric,2020,14429,3543,Kolkata,51121947
+Home Centre,Decor Items,Wood,2016,62350,2651,Delhi,165289850
+Home Centre,Carpets,Fabric,2022,25626,2494,Delhi,63911244
+Durian,Curtains,Metal,2011,27430,2722,Chennai,74664460
+Pepperfry,Wall Art,Glass,2024,46963,4250,Bangalore,199592750
+Durian,Curtains,Wood,2023,67235,66,Hyderabad,4437510
+Godrej Interio,Storage Units,Plastic,2013,12453,3241,Mumbai,40360173
+Godrej Interio,Wall Art,Metal,2016,28761,442,Mumbai,12712362
+Durian,Wall Art,Fabric,2012,74937,474,Delhi,35520138
+Godrej Interio,Lighting,Metal,2011,34462,621,Bangalore,21400902
+Pepperfry,Wall Art,Wood,2020,57246,3681,Kolkata,210722526
+IKEA,Furniture,Fabric,2019,22088,1170,Kolkata,25842960
+Durian,Carpets,Glass,2016,37677,291,Pune,10964007
+Nilkamal,Carpets,Metal,2010,16113,3947,Chennai,63598011
+Nilkamal,Curtains,Wood,2023,73515,4145,Bangalore,304719675
+Home Centre,Storage Units,Plastic,2024,11126,2329,Bangalore,25912454
+Godrej Interio,Wall Art,Fabric,2017,2360,838,Chennai,1977680
+Nilkamal,Furniture,Metal,2012,27545,764,Kolkata,21044380
+Home Centre,Curtains,Metal,2021,32690,4904,Kolkata,160311760
+IKEA,Lighting,Glass,2021,20822,2899,Kolkata,60362978
+Pepperfry,Curtains,Glass,2022,53379,825,Delhi,44037675
+Pepperfry,Curtains,Plastic,2011,71116,4076,Bangalore,289868816
+Pepperfry,Wall Art,Plastic,2012,29180,2297,Mumbai,67026460
+Nilkamal,Lighting,Wood,2014,3156,128,Chennai,403968
+IKEA,Curtains,Wood,2020,71126,3976,Kolkata,282796976
+Nilkamal,Furniture,Plastic,2017,20849,905,Pune,18868345
+Godrej Interio,Furniture,Plastic,2019,16882,2198,Kolkata,37106636
+Nilkamal,Carpets,Fabric,2016,1461,1081,Kolkata,1579341
+IKEA,Lighting,Glass,2016,38212,4990,Hyderabad,190677880
+IKEA,Lighting,Wood,2021,3720,3321,Delhi,12354120
+Godrej Interio,Carpets,Glass,2016,61115,3626,Chennai,221602990
+IKEA,Curtains,Glass,2024,9746,4232,Hyderabad,41245072
+IKEA,Lighting,Plastic,2017,46300,3506,Hyderabad,162327800
+Pepperfry,Furniture,Fabric,2010,17109,3556,Pune,60839604
+Godrej Interio,Furniture,Metal,2013,56030,457,Bangalore,25605710
+Urban Ladder,Wall Art,Fabric,2022,30827,2761,Pune,85113347
+Urban Ladder,Lighting,Fabric,2015,73341,3138,Bangalore,230144058
+IKEA,Curtains,Glass,2018,60121,1718,Bangalore,103287878
+Urban Ladder,Carpets,Fabric,2022,1756,197,Chennai,345932
+Urban Ladder,Carpets,Wood,2011,74931,4377,Kolkata,327972987
+IKEA,Curtains,Glass,2010,48708,3947,Chennai,192250476
+Urban Ladder,Storage Units,Wood,2025,26763,2000,Delhi,53526000
+Nilkamal,Decor Items,Metal,2022,40243,415,Bangalore,16700845
+Home Centre,Wall Art,Glass,2019,39863,1724,Hyderabad,68723812
+Godrej Interio,Carpets,Metal,2021,5503,4581,Kolkata,25209243
+Home Centre,Lighting,Glass,2023,65928,4544,Mumbai,299576832
+IKEA,Wall Art,Plastic,2011,72899,2596,Delhi,189245804
+Pepperfry,Lighting,Fabric,2016,26649,612,Chennai,16309188
+Godrej Interio,Storage Units,Plastic,2012,32660,3612,Pune,117967920
+IKEA,Furniture,Metal,2019,32385,2539,Delhi,82225515
+Pepperfry,Wall Art,Fabric,2011,22815,822,Delhi,18753930
+Home Centre,Carpets,Glass,2023,44385,2087,Kolkata,92631495
+IKEA,Wall Art,Fabric,2020,27758,3473,Delhi,96403534
+Godrej Interio,Wall Art,Wood,2016,26817,2617,Delhi,70180089
+Godrej Interio,Wall Art,Fabric,2022,46150,1623,Mumbai,74901450
+Durian,Decor Items,Wood,2022,13001,3744,Pune,48675744
+Nilkamal,Wall Art,Fabric,2011,30226,3341,Pune,100985066
+Urban Ladder,Lighting,Wood,2025,18578,1296,Pune,24077088
+Pepperfry,Furniture,Metal,2025,46041,3769,Bangalore,173528529
+Durian,Storage Units,Plastic,2012,43029,3889,Hyderabad,167339781
+Urban Ladder,Curtains,Glass,2020,49164,409,Pune,20108076
+Urban Ladder,Wall Art,Fabric,2016,57856,2426,Delhi,140358656
+IKEA,Carpets,Plastic,2023,28290,3059,Delhi,86539110
+Urban Ladder,Wall Art,Glass,2013,20775,3043,Pune,63218325
+Nilkamal,Carpets,Glass,2022,27523,1012,Kolkata,27853276
+Godrej Interio,Lighting,Wood,2023,24079,3682,Pune,88658878
+Durian,Carpets,Metal,2010,12361,1877,Delhi,23201597
+Urban Ladder,Curtains,Metal,2022,66861,1663,Bangalore,111189843
+IKEA,Furniture,Plastic,2023,49953,1690,Chennai,84420570
+Nilkamal,Carpets,Metal,2014,33942,2266,Chennai,76912572
+Home Centre,Carpets,Fabric,2021,27716,4362,Pune,120897192
+Godrej Interio,Furniture,Metal,2018,65124,427,Mumbai,27807948
+Godrej Interio,Curtains,Plastic,2025,45765,4264,Pune,195141960
+Durian,Wall Art,Metal,2017,5448,4335,Kolkata,23617080
+Godrej Interio,Carpets,Fabric,2021,35933,419,Pune,15055927
+Urban Ladder,Furniture,Wood,2024,51477,2246,Chennai,115617342
+IKEA,Lighting,Plastic,2018,70935,3797,Delhi,269340195
+Godrej Interio,Furniture,Wood,2019,35846,701,Pune,25128046
+Godrej Interio,Lighting,Wood,2023,47864,819,Delhi,39200616
+Home Centre,Curtains,Wood,2018,70150,2471,Delhi,173340650
+Home Centre,Wall Art,Glass,2024,46693,830,Mumbai,38755190
+Pepperfry,Furniture,Glass,2016,62072,1766,Delhi,109619152
+Nilkamal,Storage Units,Wood,2013,68449,4033,Chennai,276054817
+Urban Ladder,Storage Units,Plastic,2014,65474,1361,Bangalore,89110114
+Godrej Interio,Decor Items,Fabric,2010,14560,3409,Bangalore,49635040
+Godrej Interio,Carpets,Fabric,2023,22727,572,Hyderabad,12999844
+IKEA,Curtains,Metal,2010,62167,571,Kolkata,35497357
+Pepperfry,Furniture,Plastic,2012,13388,4928,Pune,65976064
+Nilkamal,Storage Units,Glass,2022,53033,2370,Kolkata,125688210
+Pepperfry,Carpets,Wood,2023,45538,985,Chennai,44854930
+Durian,Storage Units,Metal,2017,34197,2280,Delhi,77969160
+Nilkamal,Furniture,Fabric,2023,72060,4090,Bangalore,294725400
+Godrej Interio,Lighting,Glass,2011,20616,4633,Kolkata,95513928
+Godrej Interio,Furniture,Glass,2013,43040,4991,Chennai,214812640
+Nilkamal,Decor Items,Wood,2011,7076,3747,Bangalore,26513772
+Godrej Interio,Furniture,Fabric,2023,24299,2887,Delhi,70151213
+Urban Ladder,Furniture,Plastic,2014,72435,4133,Kolkata,299373855
+Nilkamal,Decor Items,Glass,2018,36746,2511,Bangalore,92269206
+Pepperfry,Curtains,Wood,2025,56004,3293,Pune,184421172
+Nilkamal,Furniture,Plastic,2010,52686,3409,Pune,179606574
+Godrej Interio,Decor Items,Fabric,2014,72452,735,Hyderabad,53252220
+Urban Ladder,Carpets,Glass,2023,16363,2210,Hyderabad,36162230
+Urban Ladder,Lighting,Plastic,2024,10647,4038,Bangalore,42992586
+Durian,Lighting,Plastic,2018,26955,4116,Chennai,110946780
+Pepperfry,Furniture,Plastic,2024,68078,1617,Pune,110082126
+Home Centre,Curtains,Glass,2010,19109,88,Chennai,1681592
+Home Centre,Curtains,Glass,2018,1419,2594,Chennai,3680886
+Nilkamal,Carpets,Metal,2017,50908,4925,Bangalore,250721900
+Durian,Furniture,Fabric,2013,35507,1306,Chennai,46372142
+IKEA,Lighting,Wood,2021,21137,3040,Pune,64256480
+Nilkamal,Curtains,Plastic,2020,67304,2246,Delhi,151164784
+Durian,Furniture,Metal,2019,48414,3518,Hyderabad,170320452
+Pepperfry,Storage Units,Wood,2014,1081,2758,Delhi,2981398
+Pepperfry,Curtains,Metal,2022,28220,351,Chennai,9905220
+Pepperfry,Decor Items,Glass,2014,39830,696,Delhi,27721680
+Pepperfry,Storage Units,Plastic,2020,1858,4808,Pune,8933264
+Pepperfry,Curtains,Wood,2021,29204,1809,Pune,52830036
+Durian,Lighting,Wood,2015,30656,4401,Chennai,134917056
+Durian,Wall Art,Wood,2016,10000,647,Bangalore,6470000
+Urban Ladder,Storage Units,Wood,2017,64978,711,Delhi,46199358
+Home Centre,Carpets,Wood,2024,34797,4380,Bangalore,152410860
+Godrej Interio,Carpets,Metal,2023,26411,1418,Bangalore,37450798
+Pepperfry,Lighting,Plastic,2017,42035,2631,Mumbai,110594085
+IKEA,Curtains,Glass,2020,35857,3918,Chennai,140487726
+Godrej Interio,Furniture,Glass,2023,2039,3587,Hyderabad,7313893
+Durian,Curtains,Glass,2022,66461,4915,Pune,326655815
+IKEA,Lighting,Glass,2011,46072,4358,Pune,200781776
+IKEA,Carpets,Metal,2018,62012,4608,Chennai,285751296
+IKEA,Curtains,Fabric,2016,16198,332,Kolkata,5377736
+Urban Ladder,Carpets,Plastic,2013,57303,3728,Kolkata,213625584
+Durian,Storage Units,Wood,2013,7438,1536,Kolkata,11424768
+IKEA,Furniture,Fabric,2020,7370,4132,Hyderabad,30452840
+Pepperfry,Storage Units,Glass,2017,69585,4233,Pune,294553305
+Nilkamal,Carpets,Fabric,2013,9910,510,Chennai,5054100
+IKEA,Carpets,Plastic,2022,12915,2375,Pune,30673125
+Urban Ladder,Wall Art,Wood,2024,39862,3804,Bangalore,151635048
+Godrej Interio,Wall Art,Wood,2015,23711,2518,Delhi,59704298
+Durian,Storage Units,Plastic,2014,33356,1774,Delhi,59173544
+Urban Ladder,Decor Items,Plastic,2012,2769,1426,Pune,3948594
+IKEA,Storage Units,Glass,2022,44553,2793,Mumbai,124436529
+Durian,Wall Art,Wood,2023,5270,564,Hyderabad,2972280
+Nilkamal,Carpets,Fabric,2019,11025,752,Kolkata,8290800
+IKEA,Lighting,Metal,2020,23996,1703,Hyderabad,40865188
+Urban Ladder,Storage Units,Metal,2011,14469,2116,Hyderabad,30616404
+Home Centre,Carpets,Plastic,2018,38180,72,Bangalore,2748960
+Pepperfry,Lighting,Glass,2019,49120,2510,Hyderabad,123291200
+Godrej Interio,Lighting,Metal,2018,48214,1354,Delhi,65281756
+Urban Ladder,Wall Art,Wood,2010,16377,3350,Bangalore,54862950
+Durian,Storage Units,Plastic,2019,56209,411,Chennai,23101899
+IKEA,Curtains,Fabric,2012,29425,3777,Hyderabad,111138225
+Pepperfry,Furniture,Plastic,2017,24889,1334,Hyderabad,33201926
+IKEA,Wall Art,Fabric,2015,37287,564,Chennai,21029868
+Durian,Wall Art,Plastic,2014,66638,498,Hyderabad,33185724
+IKEA,Curtains,Plastic,2014,50938,1905,Chennai,97036890
+Home Centre,Furniture,Plastic,2015,43623,3612,Bangalore,157566276
+Pepperfry,Carpets,Fabric,2024,38008,2570,Delhi,97680560
+Pepperfry,Decor Items,Fabric,2016,54861,3131,Chennai,171769791
+Durian,Storage Units,Plastic,2010,31459,1478,Mumbai,46496402
+Godrej Interio,Decor Items,Metal,2018,32690,4017,Chennai,131315730
+Home Centre,Carpets,Glass,2012,47855,972,Hyderabad,46515060
+Urban Ladder,Wall Art,Glass,2013,20308,3187,Kolkata,64721596
+IKEA,Furniture,Glass,2019,43087,2209,Kolkata,95179183
+Nilkamal,Wall Art,Fabric,2010,27784,2597,Bangalore,72155048
+IKEA,Lighting,Fabric,2022,8925,3029,Pune,27033825
+IKEA,Wall Art,Metal,2020,36859,2331,Bangalore,85918329
+Urban Ladder,Wall Art,Glass,2019,70369,2699,Pune,189925931
+IKEA,Carpets,Glass,2012,17887,363,Kolkata,6492981
+Home Centre,Carpets,Plastic,2011,6504,2663,Kolkata,17320152
+Home Centre,Carpets,Fabric,2011,61376,3133,Chennai,192291008
+Pepperfry,Decor Items,Glass,2023,74184,2306,Delhi,171068304
+Durian,Lighting,Metal,2010,73260,1087,Mumbai,79633620
+Godrej Interio,Carpets,Metal,2017,28008,3539,Bangalore,99120312
+Nilkamal,Furniture,Glass,2012,66824,2684,Hyderabad,179355616
+IKEA,Decor Items,Fabric,2025,40682,4033,Pune,164070506
+IKEA,Curtains,Metal,2012,26723,1828,Hyderabad,48849644
+Urban Ladder,Furniture,Plastic,2015,29965,3945,Delhi,118211925
+Durian,Storage Units,Metal,2022,68003,1174,Pune,79835522
+Home Centre,Storage Units,Wood,2017,4914,747,Bangalore,3670758
+Nilkamal,Furniture,Wood,2022,65765,2229,Chennai,146590185
+Pepperfry,Carpets,Fabric,2024,37121,1454,Hyderabad,53973934
+Home Centre,Curtains,Glass,2018,74097,1093,Delhi,80988021
+Durian,Curtains,Fabric,2018,26226,1979,Bangalore,51901254
+Godrej Interio,Decor Items,Fabric,2013,18572,1063,Kolkata,19742036
+Pepperfry,Curtains,Fabric,2023,4512,276,Kolkata,1245312
+Godrej Interio,Storage Units,Fabric,2014,2167,1878,Bangalore,4069626
+Urban Ladder,Lighting,Plastic,2011,52724,4967,Bangalore,261880108
+Urban Ladder,Carpets,Plastic,2020,4526,2073,Bangalore,9382398
+IKEA,Curtains,Metal,2018,28523,2502,Pune,71364546
+Godrej Interio,Decor Items,Wood,2017,9908,2135,Bangalore,21153580
+Durian,Storage Units,Fabric,2012,36443,4333,Hyderabad,157907519
+Nilkamal,Lighting,Metal,2020,32124,1130,Delhi,36300120
+Pepperfry,Wall Art,Wood,2021,9727,2370,Pune,23052990
+Home Centre,Wall Art,Glass,2022,23243,3240,Bangalore,75307320
+Durian,Lighting,Plastic,2018,64249,2680,Mumbai,172187320
+Durian,Storage Units,Wood,2012,61033,2613,Mumbai,159479229
+Urban Ladder,Decor Items,Glass,2018,26337,3342,Delhi,88018254
+Godrej Interio,Lighting,Wood,2011,23412,4671,Kolkata,109357452
+IKEA,Carpets,Plastic,2021,7271,3636,Chennai,26437356
+IKEA,Carpets,Plastic,2019,36431,4481,Chennai,163247311
+Pepperfry,Wall Art,Metal,2018,32148,2997,Kolkata,96347556
+Urban Ladder,Curtains,Fabric,2024,65532,4009,Pune,262717788
+Durian,Decor Items,Wood,2017,1977,2863,Pune,5660151
+Nilkamal,Wall Art,Wood,2018,5560,2633,Pune,14639480
+Urban Ladder,Curtains,Glass,2014,33579,211,Chennai,7085169
+Pepperfry,Curtains,Plastic,2020,22436,643,Mumbai,14426348
+Pepperfry,Carpets,Wood,2020,54351,3309,Chennai,179847459
+Urban Ladder,Storage Units,Plastic,2011,12356,4205,Hyderabad,51956980
+Pepperfry,Furniture,Wood,2017,28398,3012,Bangalore,85534776
+Urban Ladder,Storage Units,Metal,2021,12363,3938,Pune,48685494
+Home Centre,Furniture,Fabric,2024,47619,3440,Mumbai,163809360
+Urban Ladder,Lighting,Wood,2015,74570,4551,Delhi,339368070
+Godrej Interio,Carpets,Plastic,2017,27766,713,Delhi,19797158
+Urban Ladder,Curtains,Metal,2020,60689,1182,Bangalore,71734398
+Pepperfry,Decor Items,Wood,2014,27787,591,Mumbai,16422117
+Godrej Interio,Furniture,Glass,2025,59148,3024,Chennai,178863552
+Pepperfry,Storage Units,Fabric,2019,25396,917,Chennai,23288132
+IKEA,Curtains,Wood,2011,33974,2116,Hyderabad,71888984
+IKEA,Furniture,Metal,2015,64906,481,Hyderabad,31219786
+Godrej Interio,Furniture,Glass,2014,70767,4885,Chennai,345696795
+Home Centre,Furniture,Metal,2021,59982,4328,Delhi,259602096
+IKEA,Decor Items,Metal,2025,40110,1256,Pune,50378160
+Urban Ladder,Carpets,Glass,2022,56888,2578,Delhi,146657264
+Pepperfry,Decor Items,Metal,2021,9706,1219,Hyderabad,11831614
+IKEA,Wall Art,Glass,2014,37714,880,Bangalore,33188320
+IKEA,Curtains,Wood,2022,46179,1701,Chennai,78550479
+Home Centre,Carpets,Glass,2010,38450,1186,Hyderabad,45601700
+Godrej Interio,Carpets,Glass,2011,47681,2860,Hyderabad,136367660
+Godrej Interio,Carpets,Fabric,2017,47213,525,Pune,24786825
+Durian,Storage Units,Glass,2022,6812,2860,Chennai,19482320
+Home Centre,Carpets,Glass,2025,50915,1376,Pune,70059040
+Urban Ladder,Decor Items,Wood,2023,7951,1069,Chennai,8499619
+Godrej Interio,Carpets,Fabric,2022,58516,1886,Pune,110361176
+Pepperfry,Lighting,Plastic,2012,37178,4306,Delhi,160088468
+Home Centre,Curtains,Wood,2019,43452,2498,Bangalore,108543096
+IKEA,Carpets,Wood,2012,73230,4343,Bangalore,318037890
+Pepperfry,Curtains,Plastic,2017,14267,1333,Chennai,19017911
+Pepperfry,Lighting,Glass,2017,31810,709,Mumbai,22553290
+IKEA,Lighting,Metal,2011,55491,2060,Kolkata,114311460
+Home Centre,Curtains,Fabric,2017,64957,448,Hyderabad,29100736
+IKEA,Furniture,Metal,2020,13089,1783,Hyderabad,23337687
+Durian,Wall Art,Plastic,2022,45776,2175,Chennai,99562800
+Pepperfry,Storage Units,Wood,2022,44396,2221,Pune,98603516
+Nilkamal,Furniture,Wood,2010,23971,124,Mumbai,2972404
+Nilkamal,Furniture,Fabric,2015,44939,4747,Delhi,213325433
+Urban Ladder,Decor Items,Wood,2017,49513,3521,Pune,174335273
+Godrej Interio,Storage Units,Wood,2012,30534,886,Pune,27053124
+IKEA,Storage Units,Fabric,2025,73388,549,Chennai,40290012
+IKEA,Furniture,Fabric,2017,64446,187,Chennai,12051402
+Urban Ladder,Carpets,Plastic,2021,4454,2147,Hyderabad,9562738
+Urban Ladder,Decor Items,Wood,2010,19543,3746,Chennai,73208078
+Urban Ladder,Decor Items,Wood,2020,49168,1935,Chennai,95140080
+Pepperfry,Lighting,Plastic,2020,74972,2807,Chennai,210446404
+Durian,Storage Units,Glass,2025,7241,3970,Hyderabad,28746770
+IKEA,Furniture,Glass,2018,25411,1950,Delhi,49551450
+Pepperfry,Lighting,Glass,2022,12949,2660,Delhi,34444340
+Urban Ladder,Curtains,Plastic,2020,59989,4036,Kolkata,242115604
+IKEA,Wall Art,Wood,2022,22475,1499,Kolkata,33690025
+Pepperfry,Decor Items,Plastic,2018,71831,596,Chennai,42811276
+Durian,Curtains,Plastic,2014,43468,4726,Kolkata,205429768
+Pepperfry,Curtains,Glass,2019,14473,2053,Hyderabad,29713069
+Durian,Carpets,Metal,2013,66229,2146,Delhi,142127434
+Urban Ladder,Wall Art,Wood,2024,24469,753,Pune,18425157
+Durian,Curtains,Glass,2020,34868,2453,Delhi,85531204
+IKEA,Curtains,Metal,2015,10235,1675,Delhi,17143625
+Urban Ladder,Wall Art,Metal,2021,53049,3381,Hyderabad,179358669
+IKEA,Wall Art,Fabric,2016,38184,4783,Kolkata,182634072
+Nilkamal,Curtains,Wood,2014,32201,3028,Pune,97504628
+Home Centre,Wall Art,Metal,2020,72631,4786,Hyderabad,347611966
+Durian,Curtains,Glass,2022,34884,2889,Chennai,100779876
+Home Centre,Curtains,Fabric,2019,56626,3434,Bangalore,194453684
+Home Centre,Carpets,Wood,2018,37251,2709,Delhi,100912959
+Durian,Furniture,Plastic,2012,8027,1911,Bangalore,15339597
+Urban Ladder,Curtains,Glass,2024,32710,2906,Hyderabad,95055260
+Nilkamal,Lighting,Metal,2016,36841,735,Hyderabad,27078135
+IKEA,Decor Items,Metal,2019,66481,4333,Hyderabad,288062173
+Pepperfry,Storage Units,Glass,2019,66281,1669,Bangalore,110622989
+IKEA,Furniture,Metal,2025,69376,4693,Hyderabad,325581568
+Pepperfry,Furniture,Fabric,2020,64974,1481,Chennai,96226494
+IKEA,Furniture,Wood,2014,26960,925,Hyderabad,24938000
+Durian,Carpets,Fabric,2023,18433,4763,Mumbai,87796379
+Nilkamal,Curtains,Metal,2016,17814,2511,Kolkata,44730954
+Pepperfry,Carpets,Plastic,2024,49904,1415,Bangalore,70614160
+Godrej Interio,Curtains,Wood,2011,42421,1293,Mumbai,54850353
+Urban Ladder,Carpets,Wood,2013,69188,212,Hyderabad,14667856
+IKEA,Carpets,Glass,2011,16814,2024,Chennai,34031536
+IKEA,Decor Items,Glass,2023,34555,3341,Delhi,115448255
+Pepperfry,Lighting,Plastic,2022,41190,319,Pune,13139610
+Urban Ladder,Carpets,Wood,2022,24511,681,Kolkata,16691991
+Urban Ladder,Decor Items,Plastic,2021,58793,955,Pune,56147315
+Durian,Wall Art,Glass,2016,28013,3521,Hyderabad,98633773
+Godrej Interio,Lighting,Glass,2011,58584,3303,Kolkata,193502952
+Durian,Carpets,Wood,2025,8221,2064,Kolkata,16968144
+Durian,Storage Units,Fabric,2022,18527,1691,Chennai,31329157
+Durian,Furniture,Metal,2023,5158,254,Kolkata,1310132
+Durian,Wall Art,Glass,2020,65908,631,Bangalore,41587948
+Durian,Wall Art,Glass,2010,32917,890,Mumbai,29296130
+Nilkamal,Decor Items,Fabric,2018,32710,1769,Mumbai,57863990
+Urban Ladder,Wall Art,Fabric,2010,56554,2693,Mumbai,152299922
+Durian,Lighting,Plastic,2017,63238,2347,Bangalore,148419586
+Urban Ladder,Carpets,Plastic,2024,30171,924,Pune,27878004
+Urban Ladder,Carpets,Metal,2011,52301,739,Chennai,38650439
+Home Centre,Storage Units,Metal,2021,61746,4050,Kolkata,250071300
+Nilkamal,Furniture,Wood,2025,39267,3191,Bangalore,125300997
+Durian,Decor Items,Plastic,2017,18425,1472,Mumbai,27121600
+IKEA,Furniture,Glass,2022,34693,721,Hyderabad,25013653
+Pepperfry,Wall Art,Plastic,2012,31807,1221,Delhi,38836347
+Godrej Interio,Storage Units,Glass,2025,40332,3776,Kolkata,152293632
+IKEA,Furniture,Fabric,2015,55053,993,Bangalore,54667629
+Nilkamal,Lighting,Plastic,2012,13123,1499,Bangalore,19671377
+Pepperfry,Carpets,Fabric,2023,74179,3787,Chennai,280915873
+Nilkamal,Wall Art,Metal,2016,15010,2589,Chennai,38860890
+Urban Ladder,Storage Units,Metal,2019,17256,4009,Bangalore,69179304
+Pepperfry,Furniture,Wood,2018,32167,4310,Mumbai,138639770
+Urban Ladder,Decor Items,Plastic,2025,55424,2411,Delhi,133627264
+IKEA,Lighting,Fabric,2011,10906,3702,Kolkata,40374012
+IKEA,Lighting,Glass,2024,68808,3720,Chennai,255965760
+Pepperfry,Furniture,Metal,2021,73040,1803,Kolkata,131691120
+Pepperfry,Carpets,Metal,2021,65115,2402,Mumbai,156406230
+Durian,Furniture,Glass,2024,70049,1988,Kolkata,139257412
+Nilkamal,Wall Art,Fabric,2023,71387,420,Hyderabad,29982540
+Durian,Furniture,Fabric,2014,11556,4998,Chennai,57756888
+Nilkamal,Lighting,Plastic,2022,68811,4529,Mumbai,311645019
+Durian,Storage Units,Plastic,2015,37178,1981,Mumbai,73649618
+Urban Ladder,Furniture,Wood,2013,5055,474,Delhi,2396070
+Pepperfry,Carpets,Metal,2013,15284,4774,Delhi,72965816
+IKEA,Storage Units,Plastic,2025,57349,944,Hyderabad,54137456
+Nilkamal,Decor Items,Fabric,2013,35303,647,Mumbai,22841041
+Nilkamal,Curtains,Glass,2011,74594,3112,Pune,232136528
+IKEA,Furniture,Fabric,2013,45913,2386,Mumbai,109548418
+Durian,Carpets,Metal,2020,74869,4738,Delhi,354729322
+Nilkamal,Storage Units,Fabric,2025,6049,1737,Pune,10507113
+Godrej Interio,Carpets,Wood,2010,20001,622,Chennai,12440622
+Urban Ladder,Decor Items,Metal,2021,59376,2140,Chennai,127064640
+Pepperfry,Lighting,Glass,2015,10486,3719,Kolkata,38997434
+IKEA,Carpets,Wood,2010,54163,4322,Bangalore,234092486
+Pepperfry,Storage Units,Metal,2019,1461,4674,Delhi,6828714
+Godrej Interio,Carpets,Glass,2015,45643,1683,Bangalore,76817169
+Nilkamal,Carpets,Wood,2010,61763,1567,Pune,96782621
+Nilkamal,Carpets,Wood,2015,43628,4343,Delhi,189476404
+Godrej Interio,Wall Art,Metal,2019,49404,2707,Hyderabad,133736628
+IKEA,Wall Art,Plastic,2017,11326,3698,Mumbai,41883548
+Urban Ladder,Lighting,Wood,2020,69710,4998,Hyderabad,348410580
+Home Centre,Furniture,Wood,2011,26392,3638,Pune,96014096
+IKEA,Carpets,Glass,2011,29782,1587,Delhi,47264034
+Home Centre,Decor Items,Fabric,2023,1007,3187,Pune,3209309
+Godrej Interio,Furniture,Metal,2025,69419,147,Mumbai,10204593
+Durian,Decor Items,Metal,2024,30128,3265,Chennai,98367920
+Home Centre,Furniture,Plastic,2022,47279,4580,Chennai,216537820
+Urban Ladder,Lighting,Plastic,2021,20903,4782,Pune,99958146
+Durian,Carpets,Metal,2013,40691,3800,Bangalore,154625800
+Home Centre,Carpets,Plastic,2020,11554,3207,Delhi,37053678
+Godrej Interio,Curtains,Glass,2012,73782,4733,Delhi,349210206
+Durian,Decor Items,Metal,2013,56722,393,Chennai,22291746
+Godrej Interio,Furniture,Plastic,2022,49031,4716,Kolkata,231230196
+Home Centre,Furniture,Metal,2021,30101,660,Hyderabad,19866660
+Godrej Interio,Wall Art,Fabric,2016,63511,1777,Kolkata,112859047
+Urban Ladder,Curtains,Wood,2022,42123,2340,Mumbai,98567820
+Home Centre,Storage Units,Metal,2020,19552,1904,Hyderabad,37227008
+Home Centre,Storage Units,Wood,2010,14195,2658,Hyderabad,37730310
+Home Centre,Wall Art,Plastic,2015,57073,2129,Pune,121508417
+IKEA,Wall Art,Wood,2024,5695,2374,Chennai,13519930
+IKEA,Wall Art,Metal,2024,11499,4677,Kolkata,53780823
+IKEA,Decor Items,Fabric,2025,65861,1227,Kolkata,80811447
+Urban Ladder,Decor Items,Plastic,2012,10515,1141,Chennai,11997615
+Durian,Lighting,Metal,2020,19969,2841,Kolkata,56731929
+Godrej Interio,Lighting,Plastic,2019,16963,1799,Chennai,30516437
+Nilkamal,Wall Art,Glass,2016,6582,2725,Pune,17935950
+Home Centre,Curtains,Wood,2019,36385,831,Bangalore,30235935
+Godrej Interio,Furniture,Glass,2011,31482,3098,Hyderabad,97531236
+Home Centre,Decor Items,Metal,2023,48664,2155,Pune,104870920
+Urban Ladder,Curtains,Fabric,2011,55914,3917,Delhi,219015138
+Home Centre,Carpets,Plastic,2022,38867,4592,Mumbai,178477264
+IKEA,Decor Items,Wood,2013,43485,2163,Bangalore,94058055
+Nilkamal,Decor Items,Plastic,2010,18873,4020,Delhi,75869460
+Pepperfry,Lighting,Metal,2012,36835,2041,Hyderabad,75180235
+Home Centre,Furniture,Plastic,2022,65777,1117,Kolkata,73472909
+Godrej Interio,Furniture,Wood,2018,66250,1627,Chennai,107788750
+IKEA,Storage Units,Metal,2016,11182,1061,Hyderabad,11864102
+Pepperfry,Storage Units,Plastic,2024,5237,2324,Pune,12170788
+Nilkamal,Storage Units,Fabric,2016,71771,4919,Mumbai,353041549
+Pepperfry,Storage Units,Metal,2022,65412,1864,Pune,121927968
+IKEA,Carpets,Metal,2022,62729,2476,Bangalore,155317004
+Durian,Carpets,Fabric,2020,13129,4452,Bangalore,58450308
+Durian,Decor Items,Glass,2013,25969,4924,Mumbai,127871356
+Pepperfry,Wall Art,Wood,2025,35394,2601,Delhi,92059794
+Urban Ladder,Lighting,Glass,2011,61431,3707,Delhi,227724717
+Godrej Interio,Lighting,Plastic,2024,45833,57,Bangalore,2612481
+Godrej Interio,Storage Units,Fabric,2023,63933,2605,Bangalore,166545465
+Pepperfry,Decor Items,Glass,2013,73965,525,Kolkata,38831625
+Home Centre,Curtains,Metal,2015,74661,2261,Chennai,168808521
+Home Centre,Wall Art,Plastic,2020,53090,534,Kolkata,28350060
+Godrej Interio,Decor Items,Plastic,2020,32550,4704,Kolkata,153115200
+Godrej Interio,Wall Art,Glass,2012,41261,2335,Delhi,96344435
+Durian,Wall Art,Glass,2010,74600,4613,Mumbai,344129800
+Urban Ladder,Wall Art,Fabric,2023,25026,3575,Delhi,89467950
+IKEA,Decor Items,Wood,2021,7521,3389,Chennai,25488669
+Home Centre,Storage Units,Glass,2017,56954,2872,Pune,163571888
+Godrej Interio,Lighting,Glass,2021,21409,4993,Bangalore,106895137
+Durian,Lighting,Metal,2022,52930,2974,Bangalore,157413820
+Nilkamal,Storage Units,Plastic,2014,73709,308,Chennai,22702372
+Durian,Wall Art,Wood,2024,56049,332,Kolkata,18608268
+Home Centre,Curtains,Metal,2025,49695,1948,Mumbai,96805860
+Home Centre,Furniture,Fabric,2014,6456,4185,Bangalore,27018360
+Durian,Decor Items,Fabric,2020,64540,3026,Hyderabad,195298040
+IKEA,Furniture,Glass,2013,65109,2317,Kolkata,150857553
+Pepperfry,Storage Units,Glass,2015,30784,3250,Bangalore,100048000
+Home Centre,Curtains,Fabric,2012,74622,662,Hyderabad,49399764
+Durian,Decor Items,Glass,2018,6701,737,Chennai,4938637
